@@ -1,0 +1,52 @@
+name: Homely
+description: A new Flutter project.
+authors:
+  - moha-b
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get:
+  flutter_svg:
+  google_fonts:
+  smooth_page_indicator:
+  flutter_native_splash:
+  table_calendar:
+  intl:
+  carousel_slider:
+  card_scanner: ^1.0.2
+  animations:
+  get_storage:
+  flutter_screenutil:
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons:
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/images/
+    - assets/icons/
+
+flutter_native_splash:
+  image: assets/images/logo_white.png
+  color: "6759FF"
+  fullscreen: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: "assets/images/app_icon.png"
